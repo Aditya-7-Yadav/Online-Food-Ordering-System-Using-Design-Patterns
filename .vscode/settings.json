@@ -1,0 +1,7 @@
+{
+  // If you open ONLY the dp_ta folder in VS Code, this keeps packages clean.
+  "java.project.sourcePaths": [
+    "src"
+  ],
+  "java.project.outputPath": "out"
+}
